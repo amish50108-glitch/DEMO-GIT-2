@@ -3,3 +3,5 @@ def multiply(a,b):
 
 io=multiply(3,5)
 print(io)
+print("hello")
+print("Jai SRI RAM")
